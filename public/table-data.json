@@ -1,0 +1,6 @@
+{
+  "users": [
+    { "pk": 1, "first_name": "Marek", "last_name": "Nowak", "age": 18 },
+    { "pk": 2, "first_name": "Agata", "last_name": "Kowalska", "age": 32 }
+  ]
+}
